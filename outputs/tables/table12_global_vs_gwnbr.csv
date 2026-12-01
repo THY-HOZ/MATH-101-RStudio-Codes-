@@ -1,0 +1,5 @@
+Model,LogLik,Effective_K,AIC,Delta_AIC_vs_GNBR,Pearson_Dispersion,Theta_NB,Resid_Morans_I,Resid_Morans_p
+Global Poisson (+AR),-15331.36,15,30692.72,3478.17,2.727,NA,0.0717,0.142
+Global NBR (+AR),-13591.28,16,27214.55,0,1.712,1.5908,0.1298,0.014
+Mixed GWNBR: Local Intercept Only (k=20),-13317.86,34.98,26705.69,-508.87,1.267,1.9741,-0.0654,0.278
+Mixed GWNBR: Local Intercept + Density (k=20),-13232.69,46.64,26558.65,-655.9,1.22,2.1197,-0.0754,0.176

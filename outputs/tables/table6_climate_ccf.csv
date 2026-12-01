@@ -1,0 +1,13 @@
+variable,lag_month,r,p_value
+Temperature (°C),0,0.1674,0.0834
+Temperature (°C),1,0.2806,0.0033
+Temperature (°C),2,0.3992,0
+Temperature (°C),3,0.4474,0
+Relative Humidity (%),0,0.2531,0.0082
+Relative Humidity (%),1,0.1181,0.2236
+Relative Humidity (%),2,-0.0952,0.3272
+Relative Humidity (%),3,-0.3493,2e-4
+Rainfall (mm),0,0.2514,0.0087
+Rainfall (mm),1,0.1826,0.0585
+Rainfall (mm),2,0.0717,0.4606
+Rainfall (mm),3,-0.0615,0.5271

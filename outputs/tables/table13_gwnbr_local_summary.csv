@@ -1,0 +1,3 @@
+Local_Parameter,Min,Q1,Median,Mean,Q3,Max,Pct_Positive
+"Local Baseline Intercept b0(u,v) [Centered]",-9.1088,-8.5877,-8.4243,-8.4625,-8.3119,-7.8909,0
+"Local Pop. Density b1(u,v) [per 1k/km2]",-0.0428,-0.0116,-0.0053,-0.0078,3e-4,0.0173,27.9

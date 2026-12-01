@@ -1,0 +1,3 @@
+Model,LogLik,AIC,BIC,Pearson_Dispersion,Theta_NB,Obs_Zeros,Pred_Zeros,Resid_Morans_I,Resid_Morans_p
+Global Poisson,-15988.19,32004.39,32109.98,2.935,NA,9364,8992.6,0.0076,0.74
+Global Negative Binomial,-13878.56,27787.13,27900.26,1.766,1.3372,9364,9385.3,0.0255,0.46
